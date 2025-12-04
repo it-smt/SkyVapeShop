@@ -1,0 +1,30 @@
+.orders-page {
+  padding: 2rem 0;
+}
+
+.orders__back-button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.orders__title {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.orders__list {
+  list-style: none;
+  padding: 0;
+}
+
+.orders__item {
+  border: 1px solid #eee;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+}

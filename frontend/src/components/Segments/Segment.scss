@@ -1,0 +1,114 @@
+.segment {
+  border: 1px solid var(--card-border);
+  border-radius: 5px;
+  backdrop-filter: blur(10px);
+  background: var(--card-bg);
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  margin-bottom: 15px;
+  position: relative;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &__item {
+    cursor: pointer;
+    white-space: nowrap;
+    border-radius: 5px;
+    padding: 8px 15px;
+    color: var(--text-white);
+    font-size: clamp(14px, 4vw, 16px);
+    font-weight: 600;
+    line-height: 15px;
+    transition: all 0.3s ease;
+    border: none;
+    background: none;
+
+    &._active {
+      background: var(--active-bg);
+      color: var(--active-text);
+      transform: scale(1.05);
+    }
+
+    &:active {
+      transform: scale(1.02);
+    }
+
+    // Уменьшаем отступы и размер шрифта на малых экранах
+    @media (max-width: 480px) {
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 360px) {
+      padding: 5px 8px;
+      font-size: 13px;
+    }
+  }
+}
+
+// --- Адаптация контейнера ---
+@media (max-width: 768px) {
+  .segment {
+    padding: 3px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    min-height: 40px;
+
+    &::-webkit-scrollbar {
+      height: 4px;
+      display: flex;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .segment {
+    padding: 2px;
+    margin-bottom: 10px;
+
+    &__item {
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+  }
+}
+
+@media (max-width: 360px) {
+  .segment {
+    padding: 2px;
+    margin-bottom: 8px;
+
+    &__item {
+      padding: 5px 8px;
+      font-size: 13px;
+    }
+  }
+}
+
+// --- Дополнительно: для сенсорных устройств ---
+@media (pointer: coarse) {
+  .segment__item {
+    touch-action: manipulation;
+    padding: 10px 16px; // больше зона для тапа
+
+    @media (max-width: 480px) {
+      padding: 8px 12px;
+    }
+  }
+}

@@ -1,0 +1,350 @@
+.header {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px 0;
+  backdrop-filter: blur(10px);
+  position: relative;
+  z-index: 5;
+
+  &__row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  &__logo {
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 29px;
+    color: var(--primary-blue);
+    text-transform: uppercase;
+
+    & span {
+      color: var(--primary-dark);
+    }
+  }
+
+  & input {
+    border: none;
+    outline: none;
+    padding: 10px 12px 10px 37px;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--button-bg);
+    width: 100%;
+    height: 36px;
+    transition: all 0.3s ease;
+
+    &:focus {
+      background: var(--button-hover);
+      transform: scale(1.02);
+    }
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
+
+  &__profile,
+  &__cart {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  &__profile:active,
+  &__cart:active {
+    opacity: 0.8;
+    transform: translateY(-1px);
+  }
+
+  &__profile {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+  }
+
+  &__profile img,
+  &__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__cart {
+    display: flex;
+    align-items: center;
+  }
+
+  &__image {
+    margin-right: 2px;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  &__body {
+    white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 26px;
+  }
+
+  &__name {
+    color: var(--primary-dark);
+    font-size: 14px;
+    font-weight: 900;
+    line-height: 12px;
+  }
+
+  &__count {
+    color: var(--text-dark);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 8px;
+  }
+
+  .search-wrapper {
+    position: relative;
+    width: 100%;
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-image: url("./images/search.svg");
+      background-size: cover;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 12px;
+    }
+  }
+}
+
+.profile-container {
+  position: relative;
+
+  .profile-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: var(--dropdown-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    animation: slideDown 0.3s ease;
+    min-width: 150px;
+    margin-top: 10px;
+    overflow: hidden;
+
+    &.active {
+      display: block;
+    }
+
+    .dropdown-item {
+      display: block;
+      width: 100%;
+      padding: 12px 20px;
+      border: none;
+      background: none;
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      color: var(--text-dark);
+      font-size: 14px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+// --- Модальные окна: Вход / Регистрация ---
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  animation: scaleIn 0.4s ease;
+}
+
+.modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--card-border);
+  color: var(--text-light);
+}
+
+.modal__header h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.modal__close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--text-gray);
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-white);
+  }
+}
+
+.modal__form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: var(--text-white);
+  font-weight: 600;
+}
+
+.form-group input {
+  padding: 10px 12px;
+  border: 1px solid var(--card-border);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  color: var(--text-white);
+  font-size: 14px;
+  backdrop-filter: blur(5px);
+  transition: border 0.3s ease;
+
+  &:focus {
+    outline: none;
+    border-color: var(--button-bg);
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+.btn-primary {
+  padding: 12px 20px;
+  background: var(--button-bg);
+  color: var(--text-white);
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: var(--button-hover);
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .header__row {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .search-wrapper {
+    order: 3;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .profile-dropdown {
+    right: -10px;
+    min-width: 140px;
+  }
+}
+
+@media (max-width: 360px) {
+  .header__logo {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-dropdown {
+    right: -15px;
+  }
+}

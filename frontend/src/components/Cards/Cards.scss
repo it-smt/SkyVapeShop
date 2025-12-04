@@ -1,0 +1,10 @@
+.content__cards {
+  display: flex;
+  flex-direction: column;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

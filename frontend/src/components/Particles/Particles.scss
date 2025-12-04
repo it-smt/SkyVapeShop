@@ -1,0 +1,36 @@
+.particles-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* клики проходят сквозь */
+  z-index: 1; /* не -1, а выше фона, но ниже контента */
+  mix-blend-mode: screen; /* делает светлые частицы ярче, тёмные — прозрачными */
+}
+
+.particle {
+  position: absolute;
+  background: white; /* или #fff с opacity */
+  border-radius: 50%;
+  opacity: 0;
+  filter: blur(0.5px); /* лёгкий glow */
+  animation: floatParticle 20s ease-in-out infinite;
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translateY(100vh) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.7;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-100px) rotate(360deg);
+    opacity: 0;
+  }
+}
