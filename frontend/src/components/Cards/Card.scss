@@ -1,265 +1,183 @@
-// --- Анимации (оставить) ---
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes scaleIn {
-  from {
-    transform: scale(0.9);
-    opacity: 0;
-  }
-  to {
-    transform: scale(1);
-    opacity: 1;
-  }
-}
+// === ПРОФЕССИОНАЛЬНАЯ КАРТОЧКА ===
 
-.card-wrapper {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  &:last-child {
-    border: none;
-  }
-}
-
-// --- Карточка ---
 .card {
-  display: grid;
-  grid-template-columns: 60px 2fr 1fr 0.5fr;
-  align-items: center;
-  padding: 10px 0;
-  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 20px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   cursor: pointer;
+  position: relative;
+  overflow: hidden;
+
+  // Свечение на hover
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      transparent 50%
+    );
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+
+  &:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3),
+      0 0 60px rgba(59, 130, 246, 0.15);
+
+    &::before {
+      opacity: 1;
+    }
+
+    .card__image img {
+      transform: scale(1.08);
+    }
+  }
 
   &:active {
-    transform: translateY(-2px);
+    transform: translateY(-4px);
   }
 
+  // === Изображение ===
   &__image {
-    width: 60px;
-    height: 60px;
-    border-radius: 12px;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 16px;
     overflow: hidden;
+    background: rgba(255, 255, 255, 0.05);
+    margin-bottom: 16px;
+    position: relative;
 
     img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.3s ease;
+      transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
   }
 
+  // === Информация ===
   &__info {
-    margin: 5px 10px;
-    height: 40px;
+    flex: 1;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 16px;
   }
 
   &__name {
     color: var(--text-white);
-    font-size: clamp(14px, 4vw, 16px);
-    font-weight: 500;
-    line-height: 1.3;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+    letter-spacing: -0.01em;
   }
 
   &__article {
-    color: var(--text-gray);
-    font-size: clamp(12px, 3.5vw, 14px);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 13px;
     font-weight: 500;
-    line-height: 1.2;
+  }
+
+  // === Цена и кнопка ===
+  &__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   &__price {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 4px;
+    flex-direction: column;
+    gap: 2px;
 
-    span:nth-child(1) {
-      font-size: clamp(14px, 4.5vw, 16px);
-      font-weight: 900;
-      color: var(--text-light);
+    &-value {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-white);
+      letter-spacing: -0.02em;
     }
 
-    span:nth-child(2) {
-      font-size: clamp(10px, 3vw, 12px);
-      font-weight: 900;
-      color: var(--text-gray);
+    &-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.5);
+      font-weight: 500;
     }
   }
 
   &__btn {
     display: flex;
-    justify-content: end;
     align-items: center;
-    gap: 6px;
-
-    img {
-      width: 35px;
-      height: 35px;
-      padding: 3px;
-      border-radius: 5px;
-      background: var(--primary-dark);
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
   }
 }
 
-// --- Моб. версия: до 768px ---
-@media (max-width: 768px) {
-  .card {
-    grid-template-columns: 50px 1fr auto;
-    grid-template-areas:
-      "image info info"
-      "image price button";
-    gap: 8px;
-    padding: 10px 0;
-
-    &__image {
-      grid-area: image;
-      width: 50px;
-      height: 50px;
-    }
-
-    &__info {
-      grid-area: info;
-      margin: 0;
-      height: auto;
-      gap: 4px;
-    }
-
-    &__name {
-      font-size: clamp(13px, 4vw, 14px);
-      line-height: 1.2;
-      -webkit-line-clamp: 2;
-    }
-
-    &__article {
-      font-size: 11px;
-    }
-
-    &__price {
-      grid-area: price;
-      justify-content: start;
-      gap: 4px;
-
-      span:nth-child(1) {
-        font-size: 14px;
-      }
-      span:nth-child(2) {
-        font-size: 11px;
-      }
-    }
-
-    &__btn {
-      grid-area: button;
-      gap: 4px;
-
-      img {
-        width: 30px;
-        height: 30px;
-      }
-    }
-  }
-}
-
-// --- Моб. версия: до 480px ---
-@media (max-width: 480px) {
-  .card {
-    grid-template-columns: 45px 1fr auto;
-    gap: 6px;
-    padding: 8px 0;
-
-    &__image {
-      width: 45px;
-      height: 45px;
-    }
-
-    &__name {
-      font-size: clamp(12px, 4vw, 13px);
-      -webkit-line-clamp: 2;
-    }
-
-    &__article {
-      font-size: 10px;
-    }
-
-    &__price span:nth-child(1) {
-      font-size: 13px;
-    }
-
-    &__btn img {
-      width: 28px;
-      height: 28px;
-    }
-  }
-}
-
-// --- Очень маленькие экраны: до 360px ---
-@media (max-width: 360px) {
-  .card {
-    grid-template-columns: 40px 1fr auto;
-    gap: 4px;
-    padding: 6px 0;
-
-    &__image {
-      width: 40px;
-      height: 40px;
-    }
-
-    &__name {
-      font-size: 11px;
-      -webkit-line-clamp: 2;
-    }
-
-    &__article {
-      font-size: 9px;
-    }
-
-    &__price {
-      span:nth-child(1) {
-        font-size: 12px;
-      }
-      span:nth-child(2) {
-        font-size: 10px;
-      }
-    }
-
-    &__btn img {
-      width: 26px;
-      height: 26px;
-    }
-  }
-}
-
-// --- Контроллер количества ---
-.card__counter {
+// === Кнопка добавления ===
+.btn-add {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--button-bg), var(--primary-dark));
+  border: none;
+  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+
+  &:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+  }
+
+  &:active {
+    transform: scale(1.02);
+  }
+
+  img {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+  }
+}
+
+// === Счётчик ===
+.card__counter {
+  display: flex;
+  align-items: center;
   gap: 8px;
-  font-size: 14px;
-  color: var(--text-white);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 6px;
 }
 
 .counter-btn {
-  width: 28px;
-  height: 28px;
-  border: 1px solid var(--text-gray);
-  background: rgba(255, 255, 255, 0.1);
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
   color: var(--text-white);
-  border-radius: 5px;
+  border-radius: 10px;
   font-size: 18px;
+  font-weight: 600;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -271,73 +189,233 @@
   }
 
   &:active {
-    transform: translateY(1px);
+    transform: scale(0.95);
   }
 }
 
 .counter-value {
-  min-width: 30px;
+  min-width: 32px;
   text-align: center;
-  font-weight: 600;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-white);
 }
 
-// --- Модалка товара ---
+// === АДАПТИВ ===
+
+@media (max-width: 768px) {
+  .card {
+    padding: 16px;
+    border-radius: 16px;
+
+    &__image {
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    &__name {
+      font-size: 15px;
+    }
+
+    &__price-value {
+      font-size: 20px;
+    }
+
+    &__footer {
+      padding-top: 12px;
+    }
+  }
+
+  .btn-add {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .content__cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .card {
+    padding: 12px;
+    border-radius: 14px;
+
+    &__image {
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    &__name {
+      font-size: 13px;
+      -webkit-line-clamp: 2;
+    }
+
+    &__article {
+      font-size: 11px;
+    }
+
+    &__price-value {
+      font-size: 16px;
+    }
+
+    &__price-label {
+      font-size: 10px;
+    }
+
+    &__footer {
+      padding-top: 10px;
+    }
+  }
+
+  .btn-add {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .counter-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+
+  .counter-value {
+    min-width: 24px;
+    font-size: 14px;
+  }
+
+  .card__counter {
+    gap: 4px;
+    padding: 4px;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .content__cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .card {
+    padding: 10px;
+
+    &__name {
+      font-size: 12px;
+    }
+
+    &__price-value {
+      font-size: 14px;
+    }
+  }
+
+  .btn-add {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+// === МОДАЛКА ТОВАРА (обновлённая) ===
+
 .modal-product-overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 1000;
-  animation: fadeIn 0.3s ease-out;
+  animation: fadeIn 0.3s ease;
+  padding: 20px;
+  border-radius: 5px;
 }
 
 .modal-product {
-  background: rgba(0, 0, 0, 0.6);
-  border: 1px solid var(--card-border);
-  border-radius: 16px;
-  width: 90%;
-  max-width: 360px;
-  padding: 20px;
+  background: linear-gradient(
+    145deg,
+    rgba(30, 41, 59, 0.95),
+    rgba(15, 23, 42, 0.98)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
   color: var(--text-white);
   position: relative;
-  z-index: 1001;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
-  animation: scaleIn 0.3s ease-out;
-  text-align: center;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 100px rgba(59, 130, 246, 0.1);
+  animation: scaleIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .modal-product__close {
   position: absolute;
-  top: 12px;
-  right: 12px;
-  background: none;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
   border: none;
-  font-size: 28px;
+  border-radius: 12px;
   color: var(--text-white);
+  font-size: 24px;
   cursor: pointer;
-  width: 36px;
-  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
-  transition: background 0.3s ease;
+  transition: all 0.3s ease;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.2);
+    transform: rotate(90deg);
+  }
+}
+
+.btn-copy {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+  }
+
+  img {
+    width: 20px;
+    height: 20px;
+    filter: invert(1);
   }
 }
 
 .modal-product__image {
-  margin: 0 auto 15px;
-  width: 120px;
-  height: 120px;
-  border-radius: 12px;
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  border-radius: 20px;
   overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 
   img {
     width: 100%;
@@ -346,150 +424,56 @@
   }
 }
 
-.modal-product__info h2 {
-  font-size: clamp(16px, 4.5vw, 18px);
-  font-weight: 600;
-  margin: 10px 0;
-  color: var(--text-white);
+.modal-product__info {
+  text-align: center;
+
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
 }
 
 .modal-product__article {
-  color: var(--text-gray);
-  font-size: clamp(12px, 3.5vw, 14px);
-  margin-bottom: 8px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  margin-bottom: 16px;
 }
 
 .modal-product__price {
-  font-size: clamp(16px, 5vw, 18px);
-  color: var(--text-light);
-  margin: 15px 0;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-white);
+  margin: 20px 0;
+
+  span {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+  }
 }
 
 .modal-product__actions {
-  margin-top: 20px;
+  margin-top: 24px;
 }
 
-.btn-add {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--button-bg);
-  color: var(--text-white);
-  border: none;
-  border-radius: 8px;
-  font-size: 15px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-
-  &:hover {
-    background: var(--button-hover);
+@keyframes fadeIn {
+  from {
+    opacity: 0;
   }
-
-  &:active {
-    transform: translateY(1px);
+  to {
+    opacity: 1;
   }
 }
 
-// --- Адаптация счётчика в модалке ---
-.modal-product .card__counter {
-  justify-content: center;
-  gap: 10px;
-}
-.modal-product .counter-btn {
-  width: 32px;
-  height: 32px;
-  font-size: 20px;
-}
-.modal-product .counter-value {
-  font-size: 16px;
-  min-width: 36px;
-}
-
-// --- Улучшенный адаптив для модалки ---
-@media (max-width: 480px) {
-  .modal-product {
-    width: 95%;
-    padding: 16px;
-    border-radius: 14px;
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
   }
-
-  .modal-product__close {
-    top: 8px;
-    right: 8px;
-    font-size: 24px;
-  }
-
-  .modal-product__image {
-    width: 100px;
-    height: 100px;
-  }
-
-  .btn-add {
-    font-size: 14px;
-    gap: 6px;
-  }
-
-  .btn-add img {
-    width: 30px;
-    height: 30px;
-  }
-}
-
-@media (max-width: 360px) {
-  .modal-product {
-    padding: 12px;
-    border-radius: 12px;
-  }
-
-  .modal-product__close {
-    width: 30px;
-    height: 30px;
-    font-size: 22px;
-  }
-
-  .modal-product__info h2 {
-    font-size: 15px;
-  }
-
-  .modal-product__price {
-    font-size: 16px;
-  }
-
-  .btn-add {
-    font-size: 13px;
-  }
-}
-
-.btn-copy {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 50%;
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  border: none;
-  padding: 0;
-
-  &:hover {
-    background: rgba(255, 255, 255, 0.2);
-    transform: scale(1.1);
-  }
-
-  &:active {
-    transform: translateY(1px) scale(1.05);
-  }
-
-  img {
-    width: 20px;
-    height: 20px;
-    filter: invert(1); // если иконка чёрная — сделает белой
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
   }
 }

@@ -1,114 +1,135 @@
+// === iOS 26 LIQUID GLASS SEGMENTS ===
+
 .segment {
-  border: 1px solid var(--card-border);
-  border-radius: 5px;
-  backdrop-filter: blur(10px);
-  background: var(--card-bg);
-  padding: 2px;
+  position: relative;
   display: flex;
-  align-items: center;
+  gap: 4px;
+  padding: 6px;
   overflow-x: auto;
   scrollbar-width: none;
   -ms-overflow-style: none;
-  margin-bottom: 15px;
-  position: relative;
+
+  // Glass контейнер
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  margin-bottom: 16px;
 
   &::-webkit-scrollbar {
     display: none;
   }
 
-  &__item {
-    cursor: pointer;
-    white-space: nowrap;
-    border-radius: 5px;
-    padding: 8px 15px;
-    color: var(--text-white);
-    font-size: clamp(14px, 4vw, 16px);
-    font-weight: 600;
-    line-height: 15px;
-    transition: all 0.3s ease;
-    border: none;
-    background: none;
+  // === Скользящая плашка ===
+  &__slider {
+    position: absolute;
+    top: 6px;
+    left: 0;
+    height: calc(100% - 12px);
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1), 0 1px 4px rgba(0, 0, 0, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.25);
 
-    &._active {
-      background: var(--active-bg);
-      color: var(--active-text);
-      transform: scale(1.05);
+    // Плавная пружинящая анимация
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+      width 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  // === Табы ===
+  &__item {
+    position: relative;
+    z-index: 1;
+    padding: 12px 22px;
+    border-radius: 12px;
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.25s ease, transform 0.2s ease;
+
+    &:hover:not(._active) {
+      color: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.06);
     }
 
     &:active {
-      transform: scale(1.02);
+      transform: scale(0.97);
     }
 
-    // Уменьшаем отступы и размер шрифта на малых экранах
-    @media (max-width: 480px) {
-      padding: 6px 10px;
-      font-size: 14px;
-    }
-
-    @media (max-width: 360px) {
-      padding: 5px 8px;
-      font-size: 13px;
+    &._active {
+      color: #fff;
+      font-weight: 700;
     }
   }
 }
 
-// --- Адаптация контейнера ---
+// === Адаптив ===
 @media (max-width: 768px) {
   .segment {
-    padding: 3px;
-    margin-bottom: 12px;
-    border-radius: 4px;
-    min-height: 40px;
+    padding: 5px;
+    border-radius: 16px;
+    gap: 3px;
 
-    &::-webkit-scrollbar {
-      height: 4px;
-      display: flex;
+    &__slider {
+      top: 5px;
+      height: calc(100% - 10px);
+      border-radius: 11px;
     }
 
-    &::-webkit-scrollbar-track {
-      background: rgba(255, 255, 255, 0.05);
-      border-radius: 10px;
-    }
-
-    &::-webkit-scrollbar-thumb {
-      background: rgba(255, 255, 255, 0.2);
-      border-radius: 10px;
+    &__item {
+      padding: 10px 18px;
+      font-size: 14px;
+      border-radius: 11px;
     }
   }
 }
 
 @media (max-width: 480px) {
   .segment {
-    padding: 2px;
-    margin-bottom: 10px;
+    padding: 4px;
+    border-radius: 14px;
+    gap: 2px;
+    margin-bottom: 12px;
+
+    &__slider {
+      top: 4px;
+      height: calc(100% - 8px);
+      border-radius: 10px;
+    }
 
     &__item {
-      padding: 6px 10px;
-      font-size: 14px;
+      padding: 9px 14px;
+      font-size: 13px;
+      border-radius: 10px;
     }
   }
 }
 
 @media (max-width: 360px) {
   .segment {
-    padding: 2px;
-    margin-bottom: 8px;
+    padding: 3px;
+    border-radius: 12px;
+
+    &__slider {
+      top: 3px;
+      height: calc(100% - 6px);
+      border-radius: 9px;
+    }
 
     &__item {
-      padding: 5px 8px;
-      font-size: 13px;
-    }
-  }
-}
-
-// --- Дополнительно: для сенсорных устройств ---
-@media (pointer: coarse) {
-  .segment__item {
-    touch-action: manipulation;
-    padding: 10px 16px; // больше зона для тапа
-
-    @media (max-width: 480px) {
       padding: 8px 12px;
+      font-size: 12px;
+      border-radius: 9px;
     }
   }
 }

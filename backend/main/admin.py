@@ -92,6 +92,8 @@ class OrderAdmin(admin.ModelAdmin):
     list_select_related = ["user"]
 
     def order_id(self, obj):
+        if obj.id is None:
+            return "—"
         return f"ORD-{obj.id:05d}"
 
     order_id.short_description = "№ Заказа"

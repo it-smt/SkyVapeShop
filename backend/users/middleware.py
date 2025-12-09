@@ -1,3 +1,4 @@
+from django.contrib.auth.models import AnonymousUser
 from django.http import JsonResponse
 
 from users.models import User
@@ -8,6 +9,12 @@ class AuthMiddleware:
         self.get_response = get_response
 
     def __call__(self, request):
+        # ВАЖНО: Для API игнорируем сессионную авторизацию Django!
+        # Принудительно сбрасываем user
+        if request.path.startswith("/api/"):
+            request.user = AnonymousUser()
+            request._force_auth_user = None  # На случай DRF
+
         # Пути, не требующие авторизации
         public_paths = [
             "/api/v1/main/products",
@@ -24,7 +31,6 @@ class AuthMiddleware:
 
         # Создание заказа доступно всем (POST /api/v1/main/orders)
         if request.path == "/api/v1/main/orders" and request.method == "POST":
-            # Пробуем получить юзера из токена, но не требуем
             self._try_authenticate(request)
             return self.get_response(request)
 
@@ -49,9 +55,16 @@ class AuthMiddleware:
     def _try_authenticate(self, request):
         """Пытаемся аутентифицировать, но не требуем"""
         auth_header = request.headers.get("Authorization")
-        if auth_header and auth_header.startswith("Bearer "):
-            token = auth_header.split(" ")[1]
-            try:
-                request.user = User.objects.get(auth_token=token)
-            except User.DoesNotExist:
-                pass  # Остаётся AnonymousUser
+
+        if not auth_header or not auth_header.startswith("Bearer "):
+            return  # Остаётся AnonymousUser
+
+        token = auth_header.split(" ")[1]
+
+        if not token or token in ("null", "undefined", ""):
+            return
+
+        try:
+            request.user = User.objects.get(auth_token=token)
+        except User.DoesNotExist:
+            pass

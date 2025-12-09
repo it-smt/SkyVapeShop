@@ -1,14 +1,18 @@
 import { useEffect, useState } from "react";
 import { api } from "../../api/client";
+import { useToast } from "../../hooks/useToast";
+import Toast from "../Toast/Toast";
 import "./Header.scss";
 
 export default function Header({ searchQuery, onSearchChange }) {
   const [cartCount, setCartCount] = useState(0);
   const [dropdownOpen, setDropdownOpen] = useState(false);
-  const [modal, setModal] = useState(null); // 'login' | 'register'
-  const [isAuthenticated, setIsAuthenticated] = useState(false); // ← новое
+  const [modal, setModal] = useState(null);
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [isLoading, setIsLoading] = useState(false);
 
-  // Проверка токена при загрузке
+  const { toast, hideToast, success, error } = useToast();
+
   useEffect(() => {
     const token = localStorage.getItem("auth_token");
     setIsAuthenticated(!!token);
@@ -27,7 +31,6 @@ export default function Header({ searchQuery, onSearchChange }) {
     return () => window.removeEventListener("cartUpdate", updateCartCount);
   }, []);
 
-  // Закрытие dropdown при клике вне
   useEffect(() => {
     const closeDropdown = (e) => {
       if (!e.target.closest(".profile-container")) {
@@ -38,7 +41,6 @@ export default function Header({ searchQuery, onSearchChange }) {
     return () => document.removeEventListener("click", closeDropdown);
   }, []);
 
-  // Закрытие модалки по Esc
   useEffect(() => {
     const handleEsc = (e) => {
       if (e.key === "Escape") setModal(null);
@@ -47,16 +49,71 @@ export default function Header({ searchQuery, onSearchChange }) {
     return () => document.removeEventListener("keydown", handleEsc);
   }, []);
 
+  const parseError = (err) => {
+    try {
+      const parsed = JSON.parse(err.message);
+      return parsed.detail || "Произошла ошибка";
+    } catch {
+      return err.message || "Произошла ошибка";
+    }
+  };
+
   const handleLogout = () => {
     api.logout();
     setIsAuthenticated(false);
     setDropdownOpen(false);
     window.location.hash = "#main";
-    alert("Вы вышли из аккаунта");
+    success("Вы вышли из аккаунта");
+  };
+
+  const handleLogin = async (e) => {
+    e.preventDefault();
+    setIsLoading(true);
+
+    try {
+      const data = await api.post("/users/login", {
+        email: e.target.loginEmail.value,
+        password: e.target.loginPassword.value,
+      });
+      api.setToken(data.auth_token);
+      setIsAuthenticated(true);
+      setModal(null);
+      success("Добро пожаловать!");
+    } catch (err) {
+      error(parseError(err));
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const handleRegister = async (e) => {
+    e.preventDefault();
+    setIsLoading(true);
+
+    try {
+      const data = await api.post("/users/register", {
+        name: e.target.regName.value,
+        email: e.target.regEmail.value,
+        password: e.target.regPassword.value,
+        tg_username: e.target.regTg.value.trim().replace(/^@/, ""),
+      });
+      api.setToken(data.auth_token);
+      setIsAuthenticated(true);
+      setModal(null);
+      success("Регистрация успешна!");
+    } catch (err) {
+      error(parseError(err));
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
     <>
+      {toast && (
+        <Toast message={toast.message} type={toast.type} onClose={hideToast} />
+      )}
+
       <header className="header">
         <div className="container">
           <div className="header__row">
@@ -66,7 +123,6 @@ export default function Header({ searchQuery, onSearchChange }) {
             <div className="search-wrapper">
               <input
                 type="text"
-                id="searchInput"
                 placeholder="Поиск..."
                 value={searchQuery}
                 onChange={onSearchChange}
@@ -80,13 +136,10 @@ export default function Header({ searchQuery, onSearchChange }) {
                   e.stopPropagation();
                   setDropdownOpen((prev) => !prev);
                 }}
-                role="button"
-                tabIndex="0"
-                aria-label="Профиль"
               >
                 <img
                   src="images/profile.svg"
-                  alt="Иконка профиля"
+                  alt="Профиль"
                   width="30"
                   height="30"
                 />
@@ -129,17 +182,12 @@ export default function Header({ searchQuery, onSearchChange }) {
             </div>
             <div
               className="header__cart"
-              onClick={() => {
-                window.location.hash = "#cart";
-              }}
-              role="button"
-              tabIndex="0"
-              aria-label="Перейти в корзину"
+              onClick={() => (window.location.hash = "#cart")}
             >
               <div className="header__image">
                 <img
                   src="images/shopping_cart.svg"
-                  alt="Иконка корзины"
+                  alt="Корзина"
                   width="30"
                   height="30"
                 />
@@ -155,7 +203,6 @@ export default function Header({ searchQuery, onSearchChange }) {
         </div>
       </header>
 
-      {/* Модалка: Вход */}
       {modal === "login" && (
         <div className="modal-overlay" onClick={() => setModal(null)}>
           <div className="modal" onClick={(e) => e.stopPropagation()}>
@@ -165,54 +212,37 @@ export default function Header({ searchQuery, onSearchChange }) {
                 ×
               </button>
             </div>
-            <form
-              className="modal__form"
-              onSubmit={async (e) => {
-                e.preventDefault();
-                const email = document.getElementById("loginEmail").value;
-                const password = document.getElementById("loginPassword").value;
-
-                try {
-                  const data = await api.post("/users/login", {
-                    email,
-                    password,
-                  });
-                  api.setToken(data.auth_token);
-                  setIsAuthenticated(true); // ← обновляем состояние
-                  setModal(null);
-                  alert("Успешный вход!");
-                } catch (err) {
-                  alert("Ошибка: " + err.message);
-                }
-              }}
-            >
+            <form className="modal__form" onSubmit={handleLogin}>
               <div className="form-group">
-                <label htmlFor="loginEmail">Email</label>
+                <label>Email</label>
                 <input
                   type="email"
-                  id="loginEmail"
+                  name="loginEmail"
                   placeholder="Введите email"
                   required
                 />
               </div>
               <div className="form-group">
-                <label htmlFor="loginPassword">Пароль</label>
+                <label>Пароль</label>
                 <input
                   type="password"
-                  id="loginPassword"
+                  name="loginPassword"
                   placeholder="Введите пароль"
                   required
                 />
               </div>
-              <button type="submit" className="btn-primary">
-                Войти
+              <button
+                type="submit"
+                className="btn-primary"
+                disabled={isLoading}
+              >
+                {isLoading ? "Вход..." : "Войти"}
               </button>
             </form>
           </div>
         </div>
       )}
 
-      {/* Модалка: Регистрация */}
       {modal === "register" && (
         <div className="modal-overlay" onClick={() => setModal(null)}>
           <div className="modal" onClick={(e) => e.stopPropagation()}>
@@ -222,68 +252,45 @@ export default function Header({ searchQuery, onSearchChange }) {
                 ×
               </button>
             </div>
-            <form
-              className="modal__form"
-              onSubmit={async (e) => {
-                e.preventDefault();
-                const name = document.getElementById("regName").value;
-                const email = document.getElementById("regEmail").value;
-                const password = document.getElementById("regPassword").value;
-                const tg_username = document
-                  .getElementById("regTg")
-                  .value.trim()
-                  .replace(/^@/, "");
-
-                try {
-                  const data = await api.post("/users/register", {
-                    name,
-                    email,
-                    password,
-                    tg_username,
-                  });
-                  api.setToken(data.auth_token);
-                  setIsAuthenticated(true);
-                  setModal(null);
-                  alert("Регистрация успешна!");
-                } catch (err) {
-                  alert("Ошибка: " + err.message);
-                }
-              }}
-            >
+            <form className="modal__form" onSubmit={handleRegister}>
               <div className="form-group">
-                <label htmlFor="regName">Имя</label>
+                <label>Имя</label>
                 <input
                   type="text"
-                  id="regName"
+                  name="regName"
                   placeholder="Ваше имя"
                   required
                 />
               </div>
               <div className="form-group">
-                <label htmlFor="regEmail">Email</label>
+                <label>Email</label>
                 <input
                   type="email"
-                  id="regEmail"
+                  name="regEmail"
                   placeholder="Введите email"
                   required
                 />
               </div>
               <div className="form-group">
-                <label htmlFor="regPassword">Пароль</label>
+                <label>Пароль</label>
                 <input
                   type="password"
-                  id="regPassword"
+                  name="regPassword"
                   placeholder="Придумайте пароль"
                   required
                 />
               </div>
               <div className="form-group">
-                <label htmlFor="regTg">Telegram (опционально)</label>
-                <input type="text" id="regTg" placeholder="ваш_ник" />
+                <label>Telegram (опционально)</label>
+                <input type="text" name="regTg" placeholder="ваш_ник" />
                 <small>Без @, например: ivan_vape</small>
               </div>
-              <button type="submit" className="btn-primary">
-                Зарегистрироваться
+              <button
+                type="submit"
+                className="btn-primary"
+                disabled={isLoading}
+              >
+                {isLoading ? "Регистрация..." : "Зарегистрироваться"}
               </button>
             </form>
           </div>

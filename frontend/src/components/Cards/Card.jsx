@@ -7,7 +7,7 @@ export default React.memo(function Card({
   name,
   article,
   price,
-  onOpenModal, // ← будет извне
+  onOpenModal,
 }) {
   const itemKey = `cart_quantity_${id}`;
   const [quantity, setQuantity] = useState(() => {
@@ -30,63 +30,69 @@ export default React.memo(function Card({
   };
 
   const handleClick = (e) => {
-    // Блокируем клик, если попали по кнопке или изображению
-    if (e.target.closest(".card__btn") || e.target.closest("img")) return;
-    onOpenModal(); // ← передаётся извне
+    if (e.target.closest(".card__btn")) return;
+    onOpenModal();
   };
 
   return (
     <div
-      className="content__card card"
+      className="card"
       onClick={handleClick}
       role="button"
       tabIndex="0"
       aria-label={`Просмотреть товар ${name}`}
-      onKeyDown={(e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          onOpenModal();
-        }
-      }}
     >
       <div className="card__image">
-        <img src={img} width="60" height="60" alt={name} />
+        <img src={img} alt={name} loading="lazy" />
       </div>
+
       <div className="card__info">
         <h3 className="card__name">{name}</h3>
         <p className="card__article">Арт: {article}</p>
       </div>
-      <p className="card__price">
-        <span>{price}</span>
-        <span>₽/шт</span>
-      </p>
-      <div className="card__btn">
-        {quantity === 0 ? (
-          <button
-            className="btn-add"
-            onClick={() => updateQuantity(1)}
-            aria-label="Добавить в корзину"
-          >
-            <img src="images/add.svg" alt="Добавить" width="35" height="35" />
-          </button>
-        ) : (
-          <div className="card__counter">
+
+      <div className="card__footer">
+        <div className="card__price">
+          <span className="card__price-value">{price} ₽</span>
+          <span className="card__price-label">за шт.</span>
+        </div>
+
+        <div className="card__btn">
+          {quantity === 0 ? (
             <button
-              className="counter-btn"
-              onClick={() => updateQuantity(quantity - 1)}
-              aria-label="Уменьшить количество"
+              className="btn-add"
+              onClick={(e) => {
+                e.stopPropagation();
+                updateQuantity(1);
+              }}
+              aria-label="Добавить в корзину"
             >
-              −
+              <img src="images/add.svg" alt="Добавить" />
             </button>
-            <span className="counter-value">{quantity}</span>
-            <button
-              className="counter-btn"
-              onClick={() => updateQuantity(quantity + 1)}
-              aria-label="Увеличить количество"
-            >
-              +
-            </button>
-          </div>
-        )}
+          ) : (
+            <div className="card__counter">
+              <button
+                className="counter-btn"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  updateQuantity(quantity - 1);
+                }}
+              >
+                −
+              </button>
+              <span className="counter-value">{quantity}</span>
+              <button
+                className="counter-btn"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  updateQuantity(quantity + 1);
+                }}
+              >
+                +
+              </button>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );

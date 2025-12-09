@@ -1,0 +1,1644 @@
+INFO 2025-12-09 13:17:06,213 autoreload 11860 22644 Watching for file changes with StatReloader
+WARNING 2025-12-09 13:17:08,840 log 11860 5540 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:08,841 basehttp 11860 5540 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+WARNING 2025-12-09 13:17:12,862 log 11860 23068 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:12,863 basehttp 11860 23068 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+INFO 2025-12-09 13:17:13,389 basehttp 11860 26368 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:13,395 basehttp 11860 12520 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:13,414 basehttp 11860 21124 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:17:13,426 basehttp 11860 2000 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:17:13,439 basehttp 11860 23016 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:13,448 basehttp 11860 21796 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:16,812 basehttp 11860 26524 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:17:16,820 basehttp 11860 25036 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+WARNING 2025-12-09 13:17:16,926 log 11860 17908 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:16,927 basehttp 11860 17908 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+INFO 2025-12-09 13:17:18,583 basehttp 11860 22656 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:18,588 basehttp 11860 21656 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:18,595 basehttp 11860 26240 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:17:18,598 basehttp 11860 21224 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:17:18,604 basehttp 11860 15820 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:17:18,612 basehttp 11860 14424 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+WARNING 2025-12-09 13:17:20,976 log 11860 24316 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:20,977 basehttp 11860 24316 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+WARNING 2025-12-09 13:17:25,036 log 11860 25260 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:25,038 basehttp 11860 25260 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+WARNING 2025-12-09 13:17:29,032 log 11860 22532 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:29,033 basehttp 11860 22532 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+WARNING 2025-12-09 13:17:33,720 log 11860 10988 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:33,720 basehttp 11860 10988 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+WARNING 2025-12-09 13:17:39,191 log 11860 14992 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:39,192 basehttp 11860 14992 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+WARNING 2025-12-09 13:17:46,801 log 11860 14208 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:17:46,804 basehttp 11860 14208 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+INFO 2025-12-09 13:19:45,692 autoreload 3580 6556 Watching for file changes with StatReloader
+WARNING 2025-12-09 13:19:51,581 log 3580 6636 Unauthorized: /api/v1/ws
+WARNING 2025-12-09 13:19:51,582 basehttp 3580 6636 "GET /api/v1/ws?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzdkY2U1NS1lYTFmLTRlYjItYjI4ZC0xOGEzZmQ5NDgzNDkiLCJleHAiOjE3NjU4MTY0NTEsInR5cGUiOiJhY2Nlc3MifQ.t0m1qMG5bBqFP4T9ayzR4vgf7OreJTK6aOeWp88Np_0 HTTP/1.1" 401 166
+INFO 2025-12-09 13:20:18,288 basehttp 3580 19452 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:18,294 basehttp 3580 10012 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:18,302 basehttp 3580 25116 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:20:18,309 basehttp 3580 26460 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:20:18,314 basehttp 3580 23740 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:18,319 basehttp 3580 17860 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:26,807 basehttp 3580 3832 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:26,825 basehttp 3580 19688 "GET /api/v1/main/categories HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:26,846 basehttp 3580 5964 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:20:26,855 basehttp 3580 17984 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 28
+INFO 2025-12-09 13:20:26,857 basehttp 3580 18552 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:26,874 basehttp 3580 12588 "GET /api/v1/main/brands?category= HTTP/1.1" 200 2
+INFO 2025-12-09 13:20:45,972 basehttp 3580 14960 "GET /admin HTTP/1.1" 301 0
+INFO 2025-12-09 13:20:46,222 basehttp 3580 21120 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-12-09 13:20:46,402 basehttp 3580 21120 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4349
+INFO 2025-12-09 13:20:46,505 basehttp 3580 21120 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-12-09 13:20:46,505 basehttp 3580 20668 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-12-09 13:20:46,507 basehttp 3580 21120 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-12-09 13:20:46,511 basehttp 3580 20668 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-12-09 13:20:46,511 basehttp 3580 21120 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-12-09 13:20:46,536 basehttp 3580 20668 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-12-09 13:20:46,540 basehttp 3580 21120 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-12-09 13:20:46,591 log 3580 21120 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:20:46,592 basehttp 3580 21120 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:21:52,154 basehttp 3580 21120 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-12-09 13:21:52,200 basehttp 3580 21120 "GET /admin/ HTTP/1.1" 200 10773
+INFO 2025-12-09 13:21:52,231 basehttp 3580 21120 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-12-09 13:21:52,249 basehttp 3580 21120 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-12-09 13:21:52,249 basehttp 3580 20668 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+WARNING 2025-12-09 13:21:52,297 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:21:52,298 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:21:54,176 basehttp 3580 20668 "GET /admin/main/order/ HTTP/1.1" 200 13402
+INFO 2025-12-09 13:21:54,210 basehttp 3580 20668 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-12-09 13:21:54,255 basehttp 3580 21120 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 13:21:54,281 basehttp 3580 21120 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-12-09 13:21:54,293 basehttp 3580 20668 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-12-09 13:21:54,311 basehttp 3580 21120 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-12-09 13:21:54,330 basehttp 3580 20668 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-12-09 13:21:54,343 basehttp 3580 21120 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-12-09 13:21:54,368 basehttp 3580 21120 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-12-09 13:21:54,373 basehttp 3580 20668 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-12-09 13:21:54,388 basehttp 3580 20668 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-12-09 13:21:54,411 basehttp 3580 20668 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-12-09 13:21:54,494 basehttp 3580 21120 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-12-09 13:21:54,533 basehttp 3580 21120 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-12-09 13:21:54,533 basehttp 3580 20668 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+WARNING 2025-12-09 13:21:54,549 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:21:54,551 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+ERROR 2025-12-09 13:21:57,543 log 3580 20668 Internal Server Error: /admin/main/order/add/
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 683, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 290, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 330, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 685, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Order has no field named 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 210, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 173, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1075, in render
+    output = self.filter_expression.resolve(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 722, in resolve
+    obj = self.var.resolve(context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 854, in resolve
+    value = self._resolve_lookup(context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 925, in _resolve_lookup
+    current = current()
+              ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\helpers.py", line 275, in contents
+    f, attr, value = lookup_field(field, obj, model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 299, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\backend\main\admin.py", line 95, in order_id
+    return f"ORD-{obj.id:05d}"
+           ^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+ERROR 2025-12-09 13:21:57,576 basehttp 3580 20668 "GET /admin/main/order/add/ HTTP/1.1" 500 664241
+WARNING 2025-12-09 13:21:57,788 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:21:57,789 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:22:04,293 basehttp 3580 20668 "GET /admin/main/order/ HTTP/1.1" 200 13402
+WARNING 2025-12-09 13:22:04,336 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:04,339 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:22:07,356 basehttp 3580 20668 "GET /admin/main/category/ HTTP/1.1" 200 11346
+INFO 2025-12-09 13:22:07,387 basehttp 3580 20668 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:22:07,415 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:07,415 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:22:08,614 basehttp 3580 20668 "GET /admin/main/category/add/ HTTP/1.1" 200 12804
+INFO 2025-12-09 13:22:08,640 basehttp 3580 20668 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-12-09 13:22:08,645 basehttp 3580 21120 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 13:22:08,646 basehttp 3580 20668 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11973
+INFO 2025-12-09 13:22:08,659 basehttp 3580 21900 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-12-09 13:22:08,674 basehttp 3580 20668 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+WARNING 2025-12-09 13:22:08,685 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:08,686 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:22:10,124 basehttp 3580 20668 "GET /admin/main/order/ HTTP/1.1" 200 13402
+INFO 2025-12-09 13:22:10,153 basehttp 3580 20668 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:22:10,184 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:10,185 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+ERROR 2025-12-09 13:22:11,060 log 3580 20668 Internal Server Error: /admin/main/order/add/
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 683, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 290, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 330, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 685, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Order has no field named 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 210, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 173, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1075, in render
+    output = self.filter_expression.resolve(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 722, in resolve
+    obj = self.var.resolve(context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 854, in resolve
+    value = self._resolve_lookup(context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 925, in _resolve_lookup
+    current = current()
+              ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\helpers.py", line 275, in contents
+    f, attr, value = lookup_field(field, obj, model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 299, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\backend\main\admin.py", line 95, in order_id
+    return f"ORD-{obj.id:05d}"
+           ^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+ERROR 2025-12-09 13:22:11,076 basehttp 3580 20668 "GET /admin/main/order/add/ HTTP/1.1" 500 664241
+WARNING 2025-12-09 13:22:11,264 log 3580 20668 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:11,267 basehttp 3580 20668 "GET /favicon.ico HTTP/1.1" 401 166
+ERROR 2025-12-09 13:22:32,655 log 3580 15436 Internal Server Error: /admin/main/order/add/
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 683, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 290, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 330, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 685, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Order has no field named 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 210, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 173, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1075, in render
+    output = self.filter_expression.resolve(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 722, in resolve
+    obj = self.var.resolve(context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 854, in resolve
+    value = self._resolve_lookup(context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 925, in _resolve_lookup
+    current = current()
+              ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\helpers.py", line 275, in contents
+    f, attr, value = lookup_field(field, obj, model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 299, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\backend\main\admin.py", line 95, in order_id
+    return f"ORD-{obj.id:05d}"
+           ^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+ERROR 2025-12-09 13:22:32,702 basehttp 3580 15436 "GET /admin/main/order/add/ HTTP/1.1" 500 664378
+WARNING 2025-12-09 13:22:32,929 log 3580 15436 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:32,932 basehttp 3580 15436 "GET /favicon.ico HTTP/1.1" 401 166
+ERROR 2025-12-09 13:22:37,265 log 3580 25732 Internal Server Error: /admin/main/order/add/
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 683, in get_field
+    return self.fields_map[field_name]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 290, in lookup_field
+    f = _get_non_gfk_field(opts, name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 330, in _get_non_gfk_field
+    field = opts.get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\db\models\options.py", line 685, in get_field
+    raise FieldDoesNotExist(
+django.core.exceptions.FieldDoesNotExist: Order has no field named 'order_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\loader_tags.py", line 210, in render
+    return template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 173, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 243, in render
+    nodelist.append(node.render_annotated(context))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1016, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 1075, in render
+    output = self.filter_expression.resolve(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 722, in resolve
+    obj = self.var.resolve(context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 854, in resolve
+    value = self._resolve_lookup(context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\template\base.py", line 925, in _resolve_lookup
+    current = current()
+              ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\helpers.py", line 275, in contents
+    f, attr, value = lookup_field(field, obj, model_admin)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Development\SkyVapeShop\.venv\Lib\site-packages\django\contrib\admin\utils.py", line 299, in lookup_field
+    value = attr(obj)
+            ^^^^^^^^^
+  File "C:\Development\SkyVapeShop\backend\main\admin.py", line 95, in order_id
+    return f"ORD-{obj.id:05d}"
+           ^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__
+ERROR 2025-12-09 13:22:37,283 basehttp 3580 25732 "GET /admin/main/order/add/ HTTP/1.1" 500 664378
+WARNING 2025-12-09 13:22:37,474 log 3580 25732 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:22:37,477 basehttp 3580 25732 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:24:06,145 autoreload 3580 6556 C:\Development\SkyVapeShop\backend\main\admin.py changed, reloading.
+INFO 2025-12-09 13:24:07,769 autoreload 22704 5388 Watching for file changes with StatReloader
+INFO 2025-12-09 13:24:09,864 basehttp 22704 17708 "GET /admin/main/order/add/ HTTP/1.1" 200 20295
+INFO 2025-12-09 13:24:09,896 basehttp 22704 17708 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 13:24:09,975 basehttp 22704 26216 "GET /static/admin/js/inlines.js HTTP/1.1" 200 15628
+WARNING 2025-12-09 13:24:10,016 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:24:10,017 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:24:22,682 basehttp 22704 26216 "GET /admin/main/product/ HTTP/1.1" 200 12365
+INFO 2025-12-09 13:24:22,707 basehttp 22704 26216 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:24:22,742 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:24:22,748 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:24:24,187 basehttp 22704 26216 "GET /admin/main/product/add/ HTTP/1.1" 200 18212
+INFO 2025-12-09 13:24:24,215 basehttp 22704 26216 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:24:24,252 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:24:24,254 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:24:37,193 basehttp 22704 26216 "GET /admin/main/brand/add/?_to_field=id&_popup=1 HTTP/1.1" 200 5291
+INFO 2025-12-09 13:24:37,217 basehttp 22704 26216 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:24:37,245 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:24:37,246 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:24:44,503 basehttp 22704 26216 "POST /admin/main/brand/add/?_to_field=id&_popup=1 HTTP/1.1" 200 385
+INFO 2025-12-09 13:24:44,538 basehttp 22704 26216 "GET /static/admin/js/popup_response.js HTTP/1.1" 200 532
+INFO 2025-12-09 13:24:46,873 basehttp 22704 26216 "GET /admin/main/category/add/?_to_field=id&_popup=1 HTTP/1.1" 200 5098
+INFO 2025-12-09 13:24:46,895 basehttp 22704 26216 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:24:46,922 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:24:46,924 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:24:50,305 basehttp 22704 26216 "GET /admin/main/brand/1/change/?_to_field=id&_popup=1 HTTP/1.1" 200 5296
+INFO 2025-12-09 13:24:50,327 basehttp 22704 26216 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:24:50,355 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:24:50,357 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:25:09,380 basehttp 22704 26216 "POST /admin/main/brand/1/change/?_to_field=id&_popup=1 HTTP/1.1" 200 494
+INFO 2025-12-09 13:25:11,979 basehttp 22704 26216 "GET /admin/main/category/add/?_to_field=id&_popup=1 HTTP/1.1" 200 5098
+INFO 2025-12-09 13:25:11,999 basehttp 22704 26216 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 13:25:12,024 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:25:12,026 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:25:24,730 basehttp 22704 26216 "POST /admin/main/category/add/?_to_field=id&_popup=1 HTTP/1.1" 200 388
+INFO 2025-12-09 13:25:35,745 basehttp 22704 26216 "POST /admin/main/product/add/ HTTP/1.1" 302 0
+INFO 2025-12-09 13:25:35,782 basehttp 22704 26216 "GET /admin/main/product/ HTTP/1.1" 200 15229
+INFO 2025-12-09 13:25:35,812 basehttp 22704 17708 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 13:25:35,820 basehttp 22704 26216 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+WARNING 2025-12-09 13:25:35,862 log 22704 26216 Unauthorized: /favicon.ico
+WARNING 2025-12-09 13:25:35,864 basehttp 22704 26216 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 13:25:41,646 basehttp 22704 23712 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:25:41,664 basehttp 22704 460 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:25:41,686 basehttp 22704 20920 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:25:41,691 basehttp 22704 8324 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:25:41,698 basehttp 22704 21268 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:25:41,712 basehttp 22704 22584 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:25:41,721 basehttp 22704 15520 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:25:41,781 basehttp 22704 15004 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 200 100804
+INFO 2025-12-09 13:25:41,785 basehttp 22704 20192 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:25:41,814 basehttp 22704 25296 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:25:41,831 basehttp 22704 20044 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:25:55,696 basehttp 22704 15004 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:26:17,175 basehttp 22704 8248 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:26:17,181 basehttp 22704 20244 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:26:17,188 basehttp 22704 15004 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:29:28,799 basehttp 22704 25296 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:29:28,817 basehttp 22704 16720 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:29:28,835 basehttp 22704 21964 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:28,912 basehttp 22704 21116 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:28,917 basehttp 22704 23744 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:29:28,929 basehttp 22704 18312 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:28,938 basehttp 22704 8932 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:28,944 basehttp 22704 1784 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:29:28,947 basehttp 22704 10264 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:28,956 basehttp 22704 22040 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:28,960 basehttp 22704 4156 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:50,499 basehttp 22704 8320 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:50,505 basehttp 22704 9072 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:51,873 basehttp 22704 14512 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:29:51,882 basehttp 22704 6280 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:29:51,884 basehttp 22704 19220 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:51,887 basehttp 22704 24172 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:51,896 basehttp 22704 1344 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:29:51,900 basehttp 22704 24412 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:51,902 basehttp 22704 26376 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:51,917 basehttp 22704 24840 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:29:51,921 basehttp 22704 16244 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:29:51,931 basehttp 22704 4604 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:30:50,819 basehttp 22704 1784 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:32:51,336 basehttp 22704 20756 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:32:51,389 basehttp 22704 10764 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:32:51,402 basehttp 22704 6828 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:32:51,418 basehttp 22704 20488 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:32:51,455 basehttp 22704 23476 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:32:51,462 basehttp 22704 19312 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:32:51,474 basehttp 22704 18912 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:32:51,485 basehttp 22704 18944 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:32:51,524 basehttp 22704 10012 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:32:51,540 basehttp 22704 11088 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:32:51,548 basehttp 22704 11928 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:32:57,203 basehttp 22704 21272 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:32:57,207 basehttp 22704 12644 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:01,829 basehttp 22704 22184 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:33:01,833 basehttp 22704 15744 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:33:01,838 basehttp 22704 17920 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:01,847 basehttp 22704 14436 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:33:01,847 basehttp 22704 24768 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:01,847 basehttp 22704 2020 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:01,851 basehttp 22704 11192 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:01,861 basehttp 22704 23852 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:01,865 basehttp 22704 10536 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:01,871 basehttp 22704 20424 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:37,734 basehttp 22704 24100 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:37,739 basehttp 22704 23800 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:40,232 basehttp 22704 26048 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:33:40,241 basehttp 22704 9412 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:33:40,248 basehttp 22704 20040 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:40,262 basehttp 22704 22152 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:40,271 basehttp 22704 24956 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:33:40,279 basehttp 22704 20600 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:40,285 basehttp 22704 9188 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:40,295 basehttp 22704 26468 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:33:40,301 basehttp 22704 26060 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:33:40,310 basehttp 22704 22440 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:34:52,625 basehttp 22704 24244 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:35:49,392 basehttp 22704 24244 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:36:25,965 basehttp 22704 25788 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:36:25,967 basehttp 22704 460 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:36:25,980 basehttp 22704 19268 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:36:25,986 basehttp 22704 9072 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:36:25,995 basehttp 22704 4900 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:36:26,000 basehttp 22704 18512 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:36:26,000 basehttp 22704 19220 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:36:26,013 basehttp 22704 25168 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:36:26,016 basehttp 22704 26448 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:36:26,024 basehttp 22704 10584 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:36:54,955 basehttp 22704 21156 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:40:47,442 basehttp 22704 15516 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:40:47,503 basehttp 22704 21672 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:40:47,525 basehttp 22704 22512 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:40:47,525 basehttp 22704 25132 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:40:47,560 basehttp 22704 1664 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:40:47,577 basehttp 22704 23104 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:40:47,601 basehttp 22704 22832 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:40:47,681 basehttp 22704 20104 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:40:47,752 basehttp 22704 25820 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:40:47,765 basehttp 22704 23528 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:40:47,778 basehttp 22704 11828 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:43:14,311 basehttp 22704 5976 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:43:14,455 basehttp 22704 22300 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:43:14,487 basehttp 22704 20388 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:43:14,523 basehttp 22704 2572 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:43:14,561 basehttp 22704 18888 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:43:14,611 basehttp 22704 1852 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:43:14,626 basehttp 22704 24012 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:43:14,640 basehttp 22704 12380 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:43:14,656 basehttp 22704 4156 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:43:14,661 basehttp 22704 25724 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:43:14,674 basehttp 22704 21480 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:46:30,259 basehttp 22704 9640 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:46:30,270 basehttp 22704 2572 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:46:30,283 basehttp 22704 18888 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:46:30,300 basehttp 22704 24924 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:46:30,327 basehttp 22704 23456 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:46:30,331 basehttp 22704 15308 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:46:30,344 basehttp 22704 1992 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:46:30,354 basehttp 22704 4700 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 13:46:30,376 basehttp 22704 3784 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:46:30,383 basehttp 22704 1852 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:46:30,391 basehttp 22704 23360 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:48:12,510 basehttp 22704 23752 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:48:12,530 basehttp 22704 26268 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:48:12,546 basehttp 22704 20572 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:48:12,568 basehttp 22704 24864 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 13:48:12,576 basehttp 22704 7152 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 13:48:12,591 basehttp 22704 19868 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:48:12,600 basehttp 22704 24244 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:48:12,610 basehttp 22704 19700 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 13:48:12,656 basehttp 22704 21364 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 13:48:12,674 basehttp 22704 25948 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:11:51,564 basehttp 22704 24464 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:11:51,576 basehttp 22704 24504 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:11:51,613 basehttp 22704 25552 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:11:51,632 basehttp 22704 22804 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:11:51,633 basehttp 22704 23464 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:11:51,642 basehttp 22704 23616 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:11:51,660 basehttp 22704 19256 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:11:51,673 basehttp 22704 24004 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 14:11:51,679 basehttp 22704 14984 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:11:51,689 basehttp 22704 9948 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:11:51,702 basehttp 22704 25612 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:12:10,606 basehttp 22704 11112 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:12:10,611 basehttp 22704 4940 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:12:16,032 basehttp 22704 14916 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:12:16,035 basehttp 22704 21628 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:12:16,048 basehttp 22704 20632 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:12:16,052 basehttp 22704 14372 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:12:16,059 basehttp 22704 26092 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:12:16,063 basehttp 22704 15744 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:12:16,067 basehttp 22704 21976 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:12:16,078 basehttp 22704 22900 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:12:16,086 basehttp 22704 12908 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:12:16,093 basehttp 22704 20528 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:13:54,789 basehttp 22704 2824 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:13:54,793 basehttp 22704 25840 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:53,359 basehttp 22704 25924 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:17:53,387 basehttp 22704 3492 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:17:53,401 basehttp 22704 19596 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:53,408 basehttp 22704 11800 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:17:53,408 basehttp 22704 22520 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:53,419 basehttp 22704 24464 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:53,439 basehttp 22704 26408 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:53,443 basehttp 22704 24224 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 14:17:53,459 basehttp 22704 18480 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:53,460 basehttp 22704 18968 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:53,473 basehttp 22704 22040 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:54,984 basehttp 22704 14500 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:17:55,004 basehttp 22704 22384 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:17:55,028 basehttp 22704 23960 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:55,056 basehttp 22704 11088 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:55,078 basehttp 22704 19764 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:17:55,088 basehttp 22704 5796 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:55,155 basehttp 22704 22784 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:55,165 basehttp 22704 25332 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:17:55,169 basehttp 22704 21996 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:17:55,181 basehttp 22704 688 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:18:04,077 basehttp 22704 2028 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:04,083 basehttp 22704 14432 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:13,088 basehttp 22704 25064 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:18:13,093 basehttp 22704 24812 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:18:13,109 basehttp 22704 20624 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:13,111 basehttp 22704 25424 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:18:13,119 basehttp 22704 19148 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:13,119 basehttp 22704 23888 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:18:13,124 basehttp 22704 18600 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:18:13,135 basehttp 22704 14876 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:13,139 basehttp 22704 24244 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:18:13,153 basehttp 22704 19384 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:18:17,108 basehttp 22704 16576 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:17,112 basehttp 22704 20664 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:18:39,551 basehttp 22704 20564 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:18:46,152 basehttp 22704 23036 "GET /admin/main/order/ HTTP/1.1" 200 17160
+INFO 2025-12-09 14:18:46,179 basehttp 22704 23036 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 14:18:46,232 basehttp 22704 23036 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+WARNING 2025-12-09 14:18:46,246 log 22704 23036 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:18:46,247 basehttp 22704 23036 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:19:16,295 basehttp 22704 25496 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:19:16,300 basehttp 22704 5484 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:19:16,319 basehttp 22704 20560 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:16,321 basehttp 22704 10560 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:19:16,326 basehttp 22704 12568 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:16,331 basehttp 22704 10608 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:16,349 basehttp 22704 17388 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:16,357 basehttp 22704 19028 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:16,369 basehttp 22704 10692 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:16,382 basehttp 22704 19760 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:20,387 basehttp 22704 22684 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:20,392 basehttp 22704 25704 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:31,765 basehttp 22704 19220 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:19:31,775 basehttp 22704 17088 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:19:31,780 basehttp 22704 25736 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:31,787 basehttp 22704 12644 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:31,790 basehttp 22704 26296 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:19:31,793 basehttp 22704 22388 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:31,800 basehttp 22704 23252 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:31,810 basehttp 22704 25940 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:19:31,810 basehttp 22704 21312 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:19:31,826 basehttp 22704 15340 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+WARNING 2025-12-09 14:19:47,430 log 22704 3852 Bad Request: /api/v1/users/register
+WARNING 2025-12-09 14:19:47,431 basehttp 22704 3852 "POST /api/v1/users/register HTTP/1.1" 400 210
+WARNING 2025-12-09 14:19:55,722 log 22704 25924 Bad Request: /api/v1/users/register
+WARNING 2025-12-09 14:19:55,722 basehttp 22704 25924 "POST /api/v1/users/register HTTP/1.1" 400 210
+WARNING 2025-12-09 14:20:02,326 log 22704 8240 Bad Request: /api/v1/users/register
+WARNING 2025-12-09 14:20:02,326 basehttp 22704 8240 "POST /api/v1/users/register HTTP/1.1" 400 210
+WARNING 2025-12-09 14:20:31,600 log 22704 23120 Bad Request: /api/v1/users/register
+WARNING 2025-12-09 14:20:31,601 basehttp 22704 23120 "POST /api/v1/users/register HTTP/1.1" 400 210
+INFO 2025-12-09 14:24:44,085 basehttp 22704 21476 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:24:44,093 basehttp 22704 19588 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:24:44,148 basehttp 22704 24556 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:24:44,149 basehttp 22704 21664 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:24:44,151 basehttp 22704 16208 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:24:44,175 basehttp 22704 19192 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:24:44,177 basehttp 22704 13220 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:24:44,181 basehttp 22704 15624 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 14:24:44,182 basehttp 22704 8788 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:24:44,191 basehttp 22704 14168 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:24:44,194 basehttp 22704 22584 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+WARNING 2025-12-09 14:25:02,080 log 22704 24224 Bad Request: /api/v1/users/register
+WARNING 2025-12-09 14:25:02,081 basehttp 22704 24224 "POST /api/v1/users/register HTTP/1.1" 400 210
+INFO 2025-12-09 14:25:13,902 basehttp 22704 21416 "POST /api/v1/users/register HTTP/1.1" 200 232
+WARNING 2025-12-09 14:25:16,793 log 22704 9356 Unauthorized: /api/v1/main/orders
+WARNING 2025-12-09 14:25:16,795 basehttp 22704 9356 "GET /api/v1/main/orders HTTP/1.1" 401 166
+WARNING 2025-12-09 14:25:16,802 log 22704 11928 Unauthorized: /api/v1/main/orders
+WARNING 2025-12-09 14:25:16,804 basehttp 22704 11928 "GET /api/v1/main/orders HTTP/1.1" 401 166
+WARNING 2025-12-09 14:25:32,572 log 22704 23564 Unauthorized: /api/v1/main/orders
+WARNING 2025-12-09 14:25:32,574 basehttp 22704 23564 "GET /api/v1/main/orders HTTP/1.1" 401 166
+INFO 2025-12-09 14:25:32,577 basehttp 22704 19652 "GET /api/v1/main/categories HTTP/1.1" 200 52
+WARNING 2025-12-09 14:25:32,585 log 22704 20532 Unauthorized: /api/v1/main/orders
+WARNING 2025-12-09 14:25:32,588 basehttp 22704 20532 "GET /api/v1/main/orders HTTP/1.1" 401 166
+INFO 2025-12-09 14:25:32,616 basehttp 22704 14500 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:25:34,014 basehttp 22704 15176 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:25:34,763 basehttp 22704 22244 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:25:34,771 basehttp 22704 19808 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:25:34,780 basehttp 22704 21524 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:25:53,454 basehttp 22704 25776 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:25:53,460 basehttp 22704 24352 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:25:53,483 basehttp 22704 25160 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:25:53,495 basehttp 22704 26004 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:25:53,507 basehttp 22704 6476 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:25:53,517 basehttp 22704 17728 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:25:53,555 basehttp 22704 26600 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:25:53,568 basehttp 22704 10560 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:25:53,573 basehttp 22704 14012 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:25:53,593 basehttp 22704 23724 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+WARNING 2025-12-09 14:26:09,878 log 22704 26384 Unauthorized: /api/v1/users/login
+WARNING 2025-12-09 14:26:09,880 basehttp 22704 26384 "POST /api/v1/users/login HTTP/1.1" 401 142
+INFO 2025-12-09 14:26:14,954 basehttp 22704 24172 "POST /api/v1/users/login HTTP/1.1" 200 193
+INFO 2025-12-09 14:28:53,509 basehttp 22704 12680 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:28:53,545 basehttp 22704 15244 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:28:53,595 basehttp 22704 6440 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:28:53,639 basehttp 22704 20388 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:28:53,694 basehttp 22704 12868 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:28:53,706 basehttp 22704 7576 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:28:53,722 basehttp 22704 26104 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:28:53,747 basehttp 22704 20516 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:28:53,790 basehttp 22704 24208 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:28:53,813 basehttp 22704 25880 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:28:56,202 basehttp 22704 21072 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:28:56,211 basehttp 22704 7384 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:09,914 basehttp 22704 26000 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:09,921 basehttp 22704 23272 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:09,940 basehttp 22704 22092 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:09,943 basehttp 22704 3768 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:09,950 basehttp 22704 25552 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:10,000 basehttp 22704 26416 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:10,010 basehttp 22704 23596 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:10,012 basehttp 22704 16672 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:10,048 basehttp 22704 23748 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:10,066 basehttp 22704 18688 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:12,993 basehttp 22704 3536 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:13,000 basehttp 22704 6972 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:15,748 basehttp 22704 26284 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:15,759 basehttp 22704 23120 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:20,747 basehttp 22704 10580 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:20,748 basehttp 22704 23860 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:20,761 basehttp 22704 18848 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:20,774 basehttp 22704 22664 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:20,778 basehttp 22704 25472 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:20,789 basehttp 22704 24668 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:20,792 basehttp 22704 8 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:20,798 basehttp 22704 4940 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:23,936 basehttp 22704 22200 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:23,941 basehttp 22704 23576 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:23,949 basehttp 22704 8324 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:23,959 basehttp 22704 7000 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:23,959 basehttp 22704 25288 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:23,960 basehttp 22704 24148 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:23,961 basehttp 22704 23868 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:23,983 basehttp 22704 14720 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:23,987 basehttp 22704 23280 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:23,993 basehttp 22704 21268 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:34,584 basehttp 22704 12648 "POST /api/v1/users/login HTTP/1.1" 200 193
+INFO 2025-12-09 14:29:40,190 basehttp 22704 18760 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:40,204 basehttp 22704 11288 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:29:44,582 basehttp 22704 21096 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:44,592 basehttp 22704 20608 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:44,609 basehttp 22704 5228 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:44,626 basehttp 22704 15372 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:29:44,627 basehttp 22704 18000 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:44,633 basehttp 22704 22384 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:44,660 basehttp 22704 13064 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:44,698 basehttp 22704 18056 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:29:44,699 basehttp 22704 13192 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:29:44,713 basehttp 22704 20348 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:30:00,170 basehttp 22704 4596 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:30:00,177 basehttp 22704 24556 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:27,411 basehttp 22704 1992 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:27,440 basehttp 22704 21092 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:27,455 basehttp 22704 11784 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:27,472 basehttp 22704 1328 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:27,498 basehttp 22704 4044 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:27,567 basehttp 22704 26384 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:27,583 basehttp 22704 20636 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:27,596 basehttp 22704 24112 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:29,121 basehttp 22704 5408 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:29,151 basehttp 22704 9644 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:29,152 basehttp 22704 21864 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:29,161 basehttp 22704 11196 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:29,168 basehttp 22704 23176 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:29,183 basehttp 22704 12932 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:29,238 basehttp 22704 25056 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:29,250 basehttp 22704 17480 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 304 0
+INFO 2025-12-09 14:32:29,264 basehttp 22704 3172 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:29,283 basehttp 22704 12048 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:29,310 basehttp 22704 23104 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:35,730 basehttp 22704 26568 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:35,740 basehttp 22704 2520 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:35,785 basehttp 22704 14592 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:35,788 basehttp 22704 8092 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:35,890 basehttp 22704 14820 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:35,892 basehttp 22704 24388 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:35,900 basehttp 22704 15296 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:35,911 basehttp 22704 24932 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:35,926 basehttp 22704 17920 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:35,962 basehttp 22704 26588 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:37,633 basehttp 22704 21052 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:37,649 basehttp 22704 1396 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:37,665 basehttp 22704 18472 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:37,666 basehttp 22704 10296 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:37,677 basehttp 22704 10336 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:37,693 basehttp 22704 23556 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:37,705 basehttp 22704 21832 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:37,707 basehttp 22704 23884 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:37,740 basehttp 22704 23392 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:37,749 basehttp 22704 9792 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:38,899 basehttp 22704 14296 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:38,908 basehttp 22704 5228 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:38,916 basehttp 22704 19336 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:38,927 basehttp 22704 14396 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:38,944 basehttp 22704 25652 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:38,945 basehttp 22704 26208 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:38,985 basehttp 22704 10360 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:38,996 basehttp 22704 7856 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:39,015 basehttp 22704 2692 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:39,033 basehttp 22704 26288 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:40,061 basehttp 22704 19040 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:40,076 basehttp 22704 8744 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:40,098 basehttp 22704 19652 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:40,098 basehttp 22704 8116 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:40,113 basehttp 22704 21976 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:40,148 basehttp 22704 20952 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:40,172 basehttp 22704 25676 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:40,188 basehttp 22704 5184 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:40,200 basehttp 22704 24768 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:40,212 basehttp 22704 3832 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:41,293 basehttp 22704 25896 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:41,302 basehttp 22704 16392 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:41,308 basehttp 22704 25304 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:41,334 basehttp 22704 21424 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:41,338 basehttp 22704 25584 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:41,342 basehttp 22704 25544 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:41,348 basehttp 22704 2448 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:41,366 basehttp 22704 19296 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:41,385 basehttp 22704 23776 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:41,395 basehttp 22704 15744 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:42,076 basehttp 22704 21912 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:42,089 basehttp 22704 21820 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:42,129 basehttp 22704 25456 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:42,133 basehttp 22704 18524 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:42,140 basehttp 22704 2304 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:42,173 basehttp 22704 2560 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:42,185 basehttp 22704 10476 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:42,196 basehttp 22704 23952 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:42,203 basehttp 22704 15024 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:42,228 basehttp 22704 18816 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:43,932 basehttp 22704 13120 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:43,948 basehttp 22704 21240 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:43,953 basehttp 22704 14696 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:43,981 basehttp 22704 9944 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:43,989 basehttp 22704 19664 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:43,990 basehttp 22704 16052 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:43,995 basehttp 22704 24364 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:44,033 basehttp 22704 14068 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:44,040 basehttp 22704 20744 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:44,059 basehttp 22704 21644 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:45,548 basehttp 22704 8048 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:32:45,558 basehttp 22704 2136 "GET /api/v1/main/orders HTTP/1.1" 200 196
+INFO 2025-12-09 14:32:46,960 basehttp 22704 26068 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:46,964 basehttp 22704 720 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:48,218 basehttp 22704 26484 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:48,233 basehttp 22704 21040 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:48,250 basehttp 22704 16120 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:48,257 basehttp 22704 22536 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:48,264 basehttp 22704 14968 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:32:48,276 basehttp 22704 21744 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:48,291 basehttp 22704 9428 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:48,302 basehttp 22704 7540 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:48,306 basehttp 22704 5912 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:48,324 basehttp 22704 13068 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:32:51,275 basehttp 22704 16176 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:32:51,280 basehttp 22704 24208 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:04,126 basehttp 22704 3768 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:33:08,850 basehttp 22704 21596 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:33:08,878 basehttp 22704 8024 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:33:08,887 basehttp 22704 18632 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:08,901 basehttp 22704 17688 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:08,914 basehttp 22704 11076 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:33:08,925 basehttp 22704 7952 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:08,937 basehttp 22704 12764 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:08,938 basehttp 22704 7060 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:08,971 basehttp 22704 25216 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:08,983 basehttp 22704 14508 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:16,707 basehttp 22704 25536 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:16,718 basehttp 22704 24792 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:17,779 basehttp 22704 26100 "GET /api/v1/main/orders HTTP/1.1" 200 342
+INFO 2025-12-09 14:33:17,788 basehttp 22704 26436 "GET /api/v1/main/orders HTTP/1.1" 200 342
+INFO 2025-12-09 14:33:21,872 basehttp 22704 2900 "GET /admin/main/order/ HTTP/1.1" 200 18045
+INFO 2025-12-09 14:33:21,895 basehttp 22704 2900 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:33:21,955 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:33:21,959 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:33:32,584 basehttp 22704 2900 "GET /admin/main/order/2/change/ HTTP/1.1" 200 22147
+INFO 2025-12-09 14:33:32,611 basehttp 22704 2900 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:33:32,655 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:33:32,656 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:33:36,054 basehttp 22704 2900 "GET /admin/main/order/ HTTP/1.1" 200 18045
+WARNING 2025-12-09 14:33:36,098 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:33:36,099 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:33:37,118 basehttp 22704 2900 "GET /admin/main/order/1/change/ HTTP/1.1" 200 22147
+INFO 2025-12-09 14:33:37,144 basehttp 22704 2900 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:33:37,174 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:33:37,175 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:33:38,847 basehttp 22704 2900 "GET /admin/main/order/ HTTP/1.1" 200 18045
+WARNING 2025-12-09 14:33:38,885 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:33:38,887 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:33:41,834 basehttp 22704 26344 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:33:41,839 basehttp 22704 20808 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:33:41,842 basehttp 22704 22332 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:41,849 basehttp 22704 22492 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:33:41,876 basehttp 22704 5868 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:41,878 basehttp 22704 4552 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:41,881 basehttp 22704 15956 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:41,895 basehttp 22704 14496 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:41,921 basehttp 22704 18008 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:41,946 basehttp 22704 24668 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:33:45,351 basehttp 22704 14652 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:45,358 basehttp 22704 11580 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:33:54,385 basehttp 22704 18900 "POST /api/v1/main/orders HTTP/1.1" 200 148
+INFO 2025-12-09 14:33:57,064 basehttp 22704 2900 "GET /admin/main/order/ HTTP/1.1" 200 18936
+INFO 2025-12-09 14:33:57,092 basehttp 22704 2900 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:33:57,124 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:33:57,125 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:34:01,604 basehttp 22704 2900 "GET /admin/main/order/3/change/ HTTP/1.1" 200 22159
+INFO 2025-12-09 14:34:01,627 basehttp 22704 2900 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:34:01,663 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:34:01,664 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:34:02,835 basehttp 22704 2900 "GET /admin/users/user/1/change/ HTTP/1.1" 200 20374
+INFO 2025-12-09 14:34:02,864 basehttp 22704 20104 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 14:34:02,891 basehttp 22704 2900 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2025-12-09 14:34:02,894 basehttp 22704 20104 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-12-09 14:34:02,934 basehttp 22704 2900 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+WARNING 2025-12-09 14:34:02,936 log 22704 2900 Unauthorized: /favicon.ico
+INFO 2025-12-09 14:34:02,937 basehttp 22704 20104 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+WARNING 2025-12-09 14:34:02,938 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:34:03,930 basehttp 22704 2900 "GET /admin/main/order/3/change/ HTTP/1.1" 200 22159
+WARNING 2025-12-09 14:34:03,976 log 22704 2900 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:34:03,978 basehttp 22704 2900 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:34:30,380 basehttp 22704 1396 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:34:30,399 basehttp 22704 18472 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:34:30,399 basehttp 22704 10336 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:34:30,408 basehttp 22704 10296 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:34:30,418 basehttp 22704 23556 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:34:30,430 basehttp 22704 21832 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:34:30,433 basehttp 22704 23884 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:34:30,444 basehttp 22704 23392 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:28,415 autoreload 22704 5388 C:\Development\SkyVapeShop\backend\users\middleware.py changed, reloading.
+INFO 2025-12-09 14:40:29,979 autoreload 4944 24980 Watching for file changes with StatReloader
+INFO 2025-12-09 14:40:43,315 basehttp 4944 22720 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:43,320 basehttp 4944 4720 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:43,342 basehttp 4944 21680 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:43,355 basehttp 4944 17424 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:43,367 basehttp 4944 24940 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:43,375 basehttp 4944 21196 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:43,383 basehttp 4944 5268 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:43,390 basehttp 4944 22356 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:44,433 basehttp 4944 20232 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:44,439 basehttp 4944 19100 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:44,452 basehttp 4944 1568 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:44,464 basehttp 4944 6760 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:44,465 basehttp 4944 24204 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:44,475 basehttp 4944 17132 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:44,483 basehttp 4944 24552 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:44,491 basehttp 4944 25552 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:44,515 basehttp 4944 12856 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:44,524 basehttp 4944 23708 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:44,561 basehttp 4944 25924 "GET /media/images/9cf89bc0-21db-4aab-b0a4-06673b4d1ad8.jpg HTTP/1.1" 200 100804
+INFO 2025-12-09 14:40:47,293 basehttp 4944 9920 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:47,307 basehttp 4944 10524 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:51,575 basehttp 4944 12380 "POST /api/v1/users/login HTTP/1.1" 200 193
+INFO 2025-12-09 14:40:52,760 basehttp 4944 10580 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:52,770 basehttp 4944 26404 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:52,776 basehttp 4944 26040 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:52,789 basehttp 4944 23032 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:52,795 basehttp 4944 26488 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:40:52,800 basehttp 4944 21272 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:52,807 basehttp 4944 23576 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:52,813 basehttp 4944 19748 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:52,823 basehttp 4944 23868 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:52,829 basehttp 4944 19028 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:40:57,347 basehttp 4944 22056 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:40:57,350 basehttp 4944 6280 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:41:08,681 basehttp 4944 21876 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:41:11,063 basehttp 4944 15616 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:41:11,071 basehttp 4944 25772 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:41:11,085 basehttp 4944 1236 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:41:11,091 basehttp 4944 23220 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:41:11,092 basehttp 4944 6716 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:41:11,109 basehttp 4944 21636 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:41:11,116 basehttp 4944 26336 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:41:11,120 basehttp 4944 20332 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:41:11,129 basehttp 4944 21092 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:41:11,144 basehttp 4944 24880 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:41:19,763 basehttp 4944 23596 "GET /admin/main/product/ HTTP/1.1" 302 0
+INFO 2025-12-09 14:41:19,798 basehttp 4944 23596 "GET /admin/login/?next=/admin/main/product/ HTTP/1.1" 200 4375
+INFO 2025-12-09 14:41:19,823 basehttp 4944 23596 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-12-09 14:41:19,828 basehttp 4944 23596 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-12-09 14:41:19,830 basehttp 4944 23596 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-12-09 14:41:19,832 basehttp 4944 23596 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-12-09 14:41:19,836 basehttp 4944 23596 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-12-09 14:41:19,839 basehttp 4944 23596 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-12-09 14:41:19,872 log 4944 23596 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:41:19,874 basehttp 4944 23596 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:41:22,156 basehttp 4944 23596 "POST /admin/login/?next=/admin/main/product/ HTTP/1.1" 302 0
+INFO 2025-12-09 14:41:22,160 basehttp 4944 23596 "GET /admin/main/product/ HTTP/1.1" 302 0
+INFO 2025-12-09 14:41:22,167 basehttp 4944 23596 "GET /admin/login/?next=/admin/main/product/ HTTP/1.1" 200 4375
+WARNING 2025-12-09 14:41:22,208 log 4944 23596 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:41:22,210 basehttp 4944 23596 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:41:50,444 basehttp 4944 23596 "POST /admin/login/?next=/admin/main/product/ HTTP/1.1" 302 0
+INFO 2025-12-09 14:41:50,450 basehttp 4944 23596 "GET /admin/main/product/ HTTP/1.1" 302 0
+INFO 2025-12-09 14:41:50,456 basehttp 4944 23596 "GET /admin/login/?next=/admin/main/product/ HTTP/1.1" 200 4375
+WARNING 2025-12-09 14:41:50,499 log 4944 23596 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:41:50,501 basehttp 4944 23596 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:42:00,531 autoreload 4944 24980 C:\Development\SkyVapeShop\backend\users\middleware.py changed, reloading.
+INFO 2025-12-09 14:42:01,817 autoreload 17452 22076 Watching for file changes with StatReloader
+INFO 2025-12-09 14:42:05,526 basehttp 17452 14788 "POST /admin/login/?next=/admin/main/product/ HTTP/1.1" 302 0
+INFO 2025-12-09 14:42:05,586 basehttp 17452 14788 "GET /admin/main/product/ HTTP/1.1" 200 14974
+INFO 2025-12-09 14:42:05,624 basehttp 17452 19408 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 14:42:05,717 basehttp 17452 14788 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-12-09 14:42:05,725 basehttp 17452 14788 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-12-09 14:42:05,730 basehttp 17452 14788 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-12-09 14:42:05,734 basehttp 17452 14788 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-12-09 14:42:05,739 basehttp 17452 14788 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-12-09 14:42:05,741 basehttp 17452 19408 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-12-09 14:42:05,744 basehttp 17452 14788 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-12-09 14:42:05,752 basehttp 17452 19408 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-12-09 14:42:05,760 basehttp 17452 19408 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-12-09 14:42:05,763 basehttp 17452 14788 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-12-09 14:42:05,766 basehttp 17452 19408 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-12-09 14:42:05,782 basehttp 17452 19408 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-12-09 14:42:05,782 basehttp 17452 14788 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-12-09 14:42:05,788 basehttp 17452 19408 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+WARNING 2025-12-09 14:42:05,808 log 17452 19408 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:42:05,809 basehttp 17452 19408 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:42:10,077 basehttp 17452 19408 "GET /admin/main/order/ HTTP/1.1" 200 19802
+INFO 2025-12-09 14:42:10,100 basehttp 17452 19408 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+INFO 2025-12-09 14:42:10,122 basehttp 17452 19408 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+WARNING 2025-12-09 14:42:10,143 log 17452 19408 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:42:10,145 basehttp 17452 19408 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:42:24,362 basehttp 17452 20660 "POST /api/v1/users/login HTTP/1.1" 200 193
+INFO 2025-12-09 14:42:27,438 basehttp 17452 7612 "GET /api/v1/main/orders HTTP/1.1" 200 492
+INFO 2025-12-09 14:42:27,447 basehttp 17452 21476 "GET /api/v1/main/orders HTTP/1.1" 200 492
+INFO 2025-12-09 14:42:29,184 basehttp 17452 20600 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:42:29,193 basehttp 17452 23928 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:42:29,207 basehttp 17452 24152 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:29,215 basehttp 17452 23956 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:42:29,225 basehttp 17452 11992 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:29,225 basehttp 17452 12064 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:29,255 basehttp 17452 15220 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:29,269 basehttp 17452 14748 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:29,282 basehttp 17452 22184 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:29,297 basehttp 17452 24688 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:32,139 basehttp 17452 1236 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:32,143 basehttp 17452 23220 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:36,836 basehttp 17452 10648 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:42:38,927 basehttp 17452 19408 "GET /admin/main/order/ HTTP/1.1" 200 20685
+INFO 2025-12-09 14:42:38,953 basehttp 17452 19408 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:42:38,987 log 17452 19408 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:42:38,989 basehttp 17452 19408 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:42:41,923 basehttp 17452 23680 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:42:41,929 basehttp 17452 23048 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:42:41,941 basehttp 17452 4240 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:41,964 basehttp 17452 18684 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:42:41,990 basehttp 17452 16408 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:41,990 basehttp 17452 8328 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:42,037 basehttp 17452 15792 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:42,043 basehttp 17452 2960 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:42,061 basehttp 17452 9716 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:42,073 basehttp 17452 21348 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:42:44,891 basehttp 17452 5388 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:44,898 basehttp 17452 24224 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:42:49,707 basehttp 17452 24400 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:42:52,403 basehttp 17452 19408 "GET /admin/main/order/ HTTP/1.1" 200 21568
+INFO 2025-12-09 14:42:52,430 basehttp 17452 19408 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:42:52,464 log 17452 19408 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:42:52,465 basehttp 17452 19408 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:43:05,687 basehttp 17452 7048 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:43:05,696 basehttp 17452 24240 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:43:05,705 basehttp 17452 24396 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:43:05,741 basehttp 17452 20788 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:43:05,742 basehttp 17452 6060 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:43:05,765 basehttp 17452 19280 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:43:05,783 basehttp 17452 23752 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:43:05,784 basehttp 17452 4144 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:43:05,795 basehttp 17452 15972 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:43:05,800 basehttp 17452 26576 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:45:36,462 autoreload 17452 22076 C:\Development\SkyVapeShop\backend\users\middleware.py changed, reloading.
+INFO 2025-12-09 14:45:37,637 autoreload 16520 21980 Watching for file changes with StatReloader
+INFO 2025-12-09 14:45:48,376 basehttp 16520 22684 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:45:48,387 basehttp 16520 5976 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:45:48,402 basehttp 16520 24424 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:45:48,417 basehttp 16520 24552 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:45:48,423 basehttp 16520 21116 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:45:48,417 basehttp 16520 24464 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:45:48,470 basehttp 16520 3404 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:45:48,491 basehttp 16520 20424 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:45:48,492 basehttp 16520 26416 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:45:48,539 basehttp 16520 20052 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:45:51,742 basehttp 16520 8320 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:45:51,770 basehttp 16520 16392 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:45:59,845 basehttp 16520 14460 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:46:02,205 basehttp 16520 16020 "GET /admin/main/order/ HTTP/1.1" 200 22434
+INFO 2025-12-09 14:46:02,232 basehttp 16520 16020 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:46:02,261 log 16520 16020 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:46:02,265 basehttp 16520 16020 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:46:07,567 basehttp 16520 21500 "POST /api/v1/users/login HTTP/1.1" 200 193
+INFO 2025-12-09 14:46:10,655 basehttp 16520 18020 "GET /api/v1/main/orders HTTP/1.1" 200 784
+INFO 2025-12-09 14:46:10,682 basehttp 16520 22712 "GET /api/v1/main/orders HTTP/1.1" 200 784
+INFO 2025-12-09 14:46:15,562 basehttp 16520 25232 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:15,571 basehttp 16520 19472 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:15,609 basehttp 16520 24660 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:15,707 basehttp 16520 18300 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:15,708 basehttp 16520 23380 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:15,723 basehttp 16520 24680 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:15,751 basehttp 16520 3112 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:15,752 basehttp 16520 20520 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:15,767 basehttp 16520 26292 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:15,791 basehttp 16520 25804 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:18,901 basehttp 16520 1544 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:18,917 basehttp 16520 15372 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:23,187 basehttp 16520 20600 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:46:25,052 basehttp 16520 16020 "GET /admin/main/order/ HTTP/1.1" 200 23317
+INFO 2025-12-09 14:46:25,078 basehttp 16520 16020 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:46:25,115 log 16520 16020 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:46:25,117 basehttp 16520 16020 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:46:27,573 basehttp 16520 26480 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:27,578 basehttp 16520 25820 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:27,597 basehttp 16520 18780 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:27,602 basehttp 16520 8880 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:27,627 basehttp 16520 12848 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:27,635 basehttp 16520 23120 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:27,687 basehttp 16520 5236 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:27,688 basehttp 16520 5140 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:27,700 basehttp 16520 25704 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:27,732 basehttp 16520 10088 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:28,654 basehttp 16520 24172 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:28,664 basehttp 16520 20724 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:30,789 basehttp 16520 18900 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:30,802 basehttp 16520 24340 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:30,859 basehttp 16520 14872 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:30,864 basehttp 16520 15176 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:30,871 basehttp 16520 18464 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:30,888 basehttp 16520 21120 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:30,923 basehttp 16520 16632 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:30,923 basehttp 16520 2096 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:30,947 basehttp 16520 9428 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:30,974 basehttp 16520 12744 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:32,679 basehttp 16520 19732 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:32,691 basehttp 16520 26004 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:37,618 basehttp 16520 11108 "POST /api/v1/main/orders HTTP/1.1" 200 144
+INFO 2025-12-09 14:46:39,050 basehttp 16520 16020 "GET /admin/main/order/ HTTP/1.1" 200 24183
+INFO 2025-12-09 14:46:39,072 basehttp 16520 16020 "GET /admin/jsi18n/ HTTP/1.1" 200 16820
+WARNING 2025-12-09 14:46:39,108 log 16520 16020 Unauthorized: /favicon.ico
+WARNING 2025-12-09 14:46:39,109 basehttp 16520 16020 "GET /favicon.ico HTTP/1.1" 401 166
+INFO 2025-12-09 14:46:41,246 basehttp 16520 25408 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:41,269 basehttp 16520 4008 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:41,272 basehttp 16520 12008 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:41,289 basehttp 16520 25880 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:41,326 basehttp 16520 12672 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:41,355 basehttp 16520 13340 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:41,365 basehttp 16520 10360 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:41,381 basehttp 16520 19656 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:41,408 basehttp 16520 2020 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:41,428 basehttp 16520 15736 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:43,650 basehttp 16520 20420 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:43,684 basehttp 16520 21224 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:43,700 basehttp 16520 11192 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:43,709 basehttp 16520 11116 "GET /api/v1/main/categories HTTP/1.1" 200 52
+INFO 2025-12-09 14:46:43,717 basehttp 16520 26208 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:43,727 basehttp 16520 11908 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:43,761 basehttp 16520 23464 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:43,787 basehttp 16520 26296 "GET /api/v1/main/products?limit=100 HTTP/1.1" 200 271
+INFO 2025-12-09 14:46:43,796 basehttp 16520 12276 "GET /api/v1/main/brands?category= HTTP/1.1" 200 100
+INFO 2025-12-09 14:46:43,815 basehttp 16520 20436 "GET /api/v1/main/brands?category=pody HTTP/1.1" 200 100
